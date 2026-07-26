@@ -1,0 +1,717 @@
+*{
+    box-sizing: border-box;
+}
+
+
+
+:root{
+    --bg-black:black;
+    --text-black:black;
+    --bg-blue:blue;
+    --text-blue:blue;
+    --bg-white:white;
+    --text-white:white;
+    --bg-green:green;
+    --text-green:green;
+    --bg-gray:gray;
+    --text-gray:gray;
+
+}
+
+
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    margin: 0;
+}
+
+
+.containerone {
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+
+
+.row-ten{
+    float: left;
+    width: 100%;
+}
+
+.col-ten{
+    width: 50%;
+    float: left;
+
+}
+
+.row-fifth{
+    float: left;
+    width: 100%;
+}
+
+.col-fifth{
+    float: right;
+    width: 45%;
+}
+
+
+.social-icons {
+    width: 28%;
+    float: left;
+    border-right: 1px var(--bg-gray) solid;
+}
+
+.social-icons i {
+    margin: 0px;
+    margin-left: 1rem;
+    font-size: 0.9rem;
+}
+
+.phone {
+    position: relative;
+    padding-left: 20px;
+    margin-left: 0px;
+    width: 39%;
+    float: left;
+    border-right: 1px var(--bg-gray) solid;
+}
+
+.phone a {
+    text-decoration: none;
+    color:var(--bg-black);
+    padding: 10px;
+}
+
+.Search {
+    position: relative;
+    padding-left: 15px;
+    margin-left: 0px;
+    width: 23%;
+    float: left;
+}
+
+.Search a {
+    color: var(--bg-black);
+    text-decoration: none;
+    padding: 10px;
+}
+
+.site-header {
+    background: var(--bg-white);
+    color: var(--bg-black);
+    padding: 15px 114px;
+    float: left;
+    width: 100%;
+}
+
+.site-header .logo{
+    width: 50%;
+    height: 45px;
+    margin: 0px;
+}
+.site-header .logo img {
+    width: 50%;
+    float: left;
+    margin: 0px;
+}
+
+.navbar{
+    margin: 0px;
+    padding: 23px 0px;
+}
+
+.navbar a {
+    width: 70%;
+    text-align: center;
+    margin-right: 45px;
+    margin-left: 0px;
+    color: var(--bg-black);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.container-one {
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.row-fifth button {
+    float: right; 
+    width: 15%;
+    height: 50px;
+    margin-right: 25px;
+    background:transparent;
+    border: 2px var(--bg-green) solid;
+    color: var(--bg-green);
+    padding: 8px 15px;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-radius: 30px;
+}
+
+section.heading {
+    width: 100%;
+    float: left;
+    height: 300px;
+}
+
+main{
+    width: 100%;
+    float: left;
+    height: 1790px;
+
+}
+
+.container-two {
+    width: 1140px;
+    margin: 0 auto;
+}
+
+section.form-box {
+    width: 100%;
+    float: left;
+}
+
+.col {
+    margin-top: 60px;
+}
+
+.col ul {
+    display: inline;
+    padding: 0;
+}
+
+.col ul li {
+    display: inline;
+    text-decoration: none;
+}
+
+.col ul li a {
+    color: var(--bg-white);
+    text-decoration: none;
+    margin-right: 15px;
+    font-weight: 600;
+}
+
+h1 {
+    margin: 0px;
+    font-size: 38px;
+    font-weight: 700;
+}
+
+
+
+.container-three {
+    width: 1140px;
+    margin: 0 auto;
+    margin-top: -100px;
+}
+
+.container-three.container-ten {
+    width: 1240px;
+    background: var(--bg-white);
+    padding: 50px;
+}
+
+.row-one {
+    width: 100%;
+    float: left;
+    background: var(--bg-white);
+}
+
+.col-one hr {
+    width: 100%;
+    margin: 65px 0px;
+}
+
+.row-two {
+    width: 100%;
+    float: left;
+}
+
+.col-two {
+    width: 50%;
+    float: left;
+}
+
+.col-three {
+    width: 50%;
+    float: right;
+}
+
+input#name {
+    width: 95%;
+    height: 55px;
+    border: 1px var(--bg-gray) solid;
+    border-radius: 50px;
+    padding: 20px;
+    margin-top: 80px;
+    margin-left: 10px;
+}
+
+
+input#phone {
+    width: 95%;
+    height: 55px;
+    border: 1px var(--bg-gray) solid;
+    border-radius: 50px;
+    padding: 20px;
+    margin-top: 80px;
+    margin-left: 10px;
+}
+
+.row-three {
+    width: 100%;
+    float: left;
+}
+
+.col-four {
+    width: 50%;
+    float: left;
+}
+
+.col-four input#name {
+    width: 95%;
+    height: 55px;
+    border: 1px var(--bg-gray) solid;
+    border-radius: 50px;
+    padding: 20px;
+    margin-top: 20px;
+    margin-left: 10px;
+}
+
+.col-five {
+    width: 50%;
+    float: left;
+}
+
+.col-five input#name {
+    width: 95%;
+    height: 55px;
+    border: 1px var(--bg-gray) solid;
+    border-radius: 50px;
+    padding: 20px;
+    margin-top: 20px;
+    margin-left: 10px;
+}
+
+.row-four {
+    float: left;
+    width: 100%;
+    margin-bottom: 35px;
+}
+
+.col-six {
+    width: 100%;
+    float: left;
+    height: 200px;
+}
+
+textarea#message {
+    width: 100%;
+    height: 200px;
+    border: 1px var(--bg-gray) solid;
+    border-radius: 35px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.row-five {
+    width: 100%;
+    float: left;
+    margin-bottom: 50px;
+}
+
+.col-sev {
+    width: 100%;
+    float: left;
+}
+
+button {
+    width: 18%;
+    height: 55px;
+    border: 1px var(--bg-green) solid;
+    border-radius: 50px;
+    background: var(--bg-green);
+}
+
+.col-sev a {
+    text-decoration: none;
+    color: var(--bg-white);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.row-one h2 {
+    font-size: 32.2px;
+    font-weight: 500;
+}
+
+.row-one p {
+    color: var(--bg-gray);
+    margin-bottom: 40px;
+}
+
+.row-six {
+    width: 100%;
+    float: left;
+    margin-bottom: 80px;
+}
+
+.col-ei {
+    width: 50%;
+    float: left;
+}
+
+.col-ei p {
+    color: var(--bg-black);
+    font-size: 20px;
+    font-weight: 700;
+    margin-top: 0;
+}
+
+.col-ei hr {
+    width: 95%;
+    margin: 50px 0px;
+}
+
+.col-ei ul {
+    text-decoration: none;
+    padding: 0;
+}
+
+.col-ei ul li {
+    text-decoration: none;
+    list-style: none;
+    margin-bottom: 22px;
+}
+
+.col-ei ul li a {
+    text-decoration: none;
+    color: var(--bg-black);
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.col-nine {
+    width: 50%;
+    float: left;
+}
+
+
+
+
+
+
+
+
+.second-container {
+    background: var(--bg-blue);
+    width: 100%;
+    float: left;
+    height: 215px;
+    margin-bottom: 50px;
+}
+
+
+.second{
+    float: left;
+    width: 60%;
+    height: 165px;
+    color: var(--bg-white);
+}
+
+.second h3 {
+    width: 100%;
+    margin: 43px 0px 0px 0px;
+    font-weight: 500;
+    font-size: 1.2em;
+}
+
+.second h2 {
+    font-size: 30px;
+    margin: 5px 0px;
+}
+
+.second p {
+    font-weight: 600;
+    margin: 10px 0px;
+    color: beige;
+}
+
+
+.call{
+    float: left;
+    width: 38%;
+    height: 165px;
+    text-align: center;
+    margin: 40px 1px 1px 1px;
+    padding: 17px 0 1px 0;
+}
+
+.row-eigt {
+    float: left;
+    width: 100%;
+}
+
+.call i{
+    float: left;
+    font-size: 30px;
+    color: var(--bg-white);
+    padding: 14px;
+}
+
+.col-tei {
+    width: 50%;
+    float: left;
+    border-right: 1px white solid;
+}
+
+.call i.fa-solid.fa-phone {
+    color: white;
+    padding: 1px 1px 1px 1px;
+    margin: 10px 1px 1px 1px;
+}
+
+.call p {
+    display: inline;
+    color: white;
+    padding-right: 55px;
+}
+
+
+.call  strong a {
+    width: 156px;
+    float: left;
+    display: inline;
+    font-size: 17px;
+    font-weight: 700;
+    color: white;
+    text-decoration: none;
+}
+
+.call button{
+    background: var(--bg-white);
+    color: var(--bg-black);
+    float: right;
+    width: 80%;
+    height: 50px;
+    font-weight: bolder;
+    border-radius: 50px;
+    margin-right: 0px;
+    font-size: 14px;
+    border: 1px var(--bg-white) solid;
+}
+
+.col-tnine {
+    width: 50%;
+    float: left;
+}
+
+.container{
+    width: 1140px;
+    margin: 0 auto;
+}
+
+.row-nint{
+    width: 100%;
+    margin: 0px;
+    height: 360px;
+}
+.col-th {
+    float: left;
+    width: 40%;
+
+}
+
+.col-th ul{
+    width: 100%;
+    list-style: none;
+    padding: 3px 10px 14px 0px;
+}
+
+
+.col-th img{
+    width: 25%;
+    height: 40px;
+    margin: 30px 0px;
+}
+
+.col-th p{
+    width: 70%;
+    height: 40px;
+    margin: 0px 30px 25px 0px;
+    color: var(--bg-gray);
+    font-size: 15px;
+}
+
+.ones{
+    width: 40%;
+    height: 40px;
+}
+
+.ones a {
+    color: var(--bg-black);
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.ones li{
+    margin: 18px 0px;
+}
+
+.twot{
+    width: 30%;
+    margin: 45px 0px;
+    float: left;   
+}
+
+.twot li{
+    margin: 5px;
+    padding: 1px;
+}
+
+.twot img {
+    width: 70%;
+    max-width: 10px 10px;
+}
+
+.twot i.fa-brands.fa-instagram {
+    margin: 10px;
+    font-size: 15px;
+    color: var(--bg-black);
+}
+
+.twot i.fa-brands.fa-square-facebook{
+    margin: 10px;
+    font-size: 15px;
+}    
+
+.twot i.fa-brands.fa-x-twitter {
+    margin: 10px;
+    font-size: 15px;
+}
+
+
+.col-twot{
+    float: left;
+    width: 59%;
+    height: 270px;
+}
+
+.option{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.option li{
+    float: left;
+    width: 50%;
+    margin: 10px 0;
+    font-size: 13px;
+}
+
+.option li a{
+    text-decoration: none;
+    color: var(--bg-gray);
+}
+
+.option-one{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.option-one li{
+    float: left;
+    width: 50%;
+    margin: 10px 0;
+    font-size: 13px;
+}
+
+.option-one li a{
+    text-decoration: none;
+    color: var(--bg-gray);
+}
+
+.row-twot{
+    box-sizing: content-box;
+    width: 100%;
+    float: left;
+    height: 260px;
+}
+
+
+
+.col-thone{
+    box-sizing: content-box;
+    float: left;
+    width: 50%;
+}
+
+.col-thone h4 {
+    font-size: 17.64px;
+}
+
+.col-thtwo{
+    float: left;
+    width: 50%;
+}
+
+.col-thtwo h4 {
+    font-size: 17.64px;
+}
+
+.mail{
+    float: left;
+    width: 75%;
+    height: 75px;
+}
+
+.mail h4{
+    float: left;
+    width: 40%;
+    margin: 10px;
+}
+
+form.user{
+    float: left;
+    width: 30%;
+    height: 49%;
+}
+
+input.username{
+    width: 150%;
+    height: 45px;
+    border: 1px var(--bg-gray) solid;
+    border-radius: 40px;
+}
+
+hr{
+    width: 100%;
+}
+
+
+.instruction {
+    width: 100%;
+    float: left;
+}
+
+
+.instruction p{
+    float: left;
+    width: 100%;
+    height: 50px;
+    text-align: center;
+    color: var(--bg-gray);
+    font-size: 13px;
+}
+
+footer.footer {
+    width: 99%;
+    float: left;
+}
+
+
+

@@ -1,0 +1,760 @@
+*{
+    box-sizing: border-box;
+}
+
+
+:root{
+    --bg-black:black;
+    --text-black:black;
+    --bg-blue:blue;
+    --text-blue:blue;
+    --bg-white:white;
+    --text-white:white;
+    --bg-green:green;
+    --text-green:green;
+    --bg-gray:gray;
+    --text-gray:gray;
+
+}
+
+
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    margin: 0;
+    font-size: 14px;
+}
+
+
+.containerone {
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+
+
+.row-ten{
+    float: left;
+    width: 100%;
+}
+
+.col-ten{
+    width: 50%;
+    float: left;
+
+}
+
+.row-fifth{
+    float: left;
+    width: 100%;
+}
+
+.col-fifth{
+    float: right;
+    width: 45%;
+}
+
+
+.social-icons {
+    width: 28%;
+    float: left;
+    border-right: 1px gray solid;
+}
+
+.social-icons i {
+    margin-left: 16px;
+    font-size: 14.4px;
+}
+
+
+.phone {
+    position: relative;
+    padding-left: 20px;
+    width: 39%;
+    float: left;
+    border-right: 1px gray solid;
+}
+
+.phone a {
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+}
+
+.Search {
+    position: relative;
+    padding-left: 15px;
+    margin-left: 10px;
+    width: 25%;
+    float: left;
+}
+
+.Search a {
+    color: black;
+    text-decoration: none;
+    padding: 10px;
+}
+
+.site-header {
+    background: white;
+    color: black;
+    padding: 15px 114px;
+    float: left;
+    width: 100%;
+}
+
+.site-header .logo{
+    width: 50%;
+    height: 45px;
+    margin: 0px;
+}
+.site-header .logo img {
+    width: 50%;
+    float: left;
+    margin: 0px;
+}
+
+.navbar{
+    margin: 0px;
+    padding: 23px 0px;
+}
+
+.navbar a {
+    width: 70%;
+    text-align: center;
+    margin-right: 45px;
+    margin-left: 0px;
+    color: black;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.container-one {
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.row-fifth button {
+    float: right; 
+    width: 15%;
+    height: 50px;
+    margin-right: 25px;
+    background:transparent;
+    border: 2px green solid;
+    color: green;
+    padding: 8px 15px;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-radius: 30px;
+}
+
+main{
+    width: 100%;
+    float: left;
+} 
+
+.container-two{
+    width: 1140px;
+    margin: 0 auto;
+}
+
+section.heading {
+    width: 100%;
+    float: left;
+    height: 300px;
+}
+
+.col {
+    margin-top: 60px;
+}
+
+.col ul {
+    display: inline;
+    padding: 0;
+}
+
+.col ul li {
+    display: inline;
+    text-decoration: none;
+}
+
+.col ul li a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+    font-weight: 600;
+}
+
+h1 {
+    margin: 0px;
+    font-size: 38px;
+    font-weight: 700;
+}
+
+section.About {
+    width: 100%;
+    float: left;
+}
+
+
+
+
+.container-one {
+    max-width: 1140px;
+    margin: 0 auto;
+    margin-top: -100px;
+    background: white;
+}
+
+.container-one.container-three {
+    max-width: 1370px;
+    background: white;
+    padding: 80px 110px 60px 110px;
+}
+
+.col-one h2 {
+    font-size: 32.2px;
+    font-weight: 500;
+}
+
+.col-one p {
+    color: gray;
+    font-size: 18.9px;
+    margin: 0 0 20px;
+}
+
+p.parah {
+    font-size: 14px;
+}
+
+.row-two {
+    width: 100%;
+    float: left;
+    margin-bottom: 50px;
+}
+
+.row-two h4 {
+    font-size: 21px;
+    margin: 0;
+}
+
+.row-two p {
+    padding: 0px 90px;
+    color: gray;
+}
+
+.row-two a {
+    color: blue;
+    text-decoration: none;
+}
+
+.row-two i.fa-solid.fa-arrow-right {
+    color: blue;
+}
+
+.col-two {
+    width: 50%;
+    float: left;
+    padding: 20px;
+    text-align: center;
+}
+
+.col-two i.fa-regular.fa-house {
+    font-size: 100px;
+    color: blue;
+}
+
+.col-three {
+    width: 50%;
+    float: left;
+    padding: 20px;
+    text-align: center;
+}
+
+.col-three i.fa-solid.fa-briefcase {
+    font-size: 100px;
+    color: blue;
+}
+
+.col-four {
+    width: 50%;
+    float: left;
+    padding: 20px;
+    text-align: center;
+}
+
+.col-four i.fa-regular.fa-heart {
+    font-size: 100px;
+    color: blue;
+}
+
+.col-five {
+    width: 50%;
+    float: left;
+    padding: 20px;
+    text-align: center;
+}
+
+.col-five i.fa-solid.fa-dharmachakra {
+    font-size: 100px;
+    color: blue;
+}
+
+
+
+
+
+.insurance {
+    width: 100%;
+    float: left;
+    height: 590px;
+    padding: 20px 20px 0px 20px;
+    text-align: center;
+    background-size: 100%;
+}
+
+
+.container-five {
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.form{
+    width: 60%;
+    height: 397px;
+    box-sizing: border-box;
+    background: white;
+    padding: 0px;
+    border-radius: 0;
+    text-align: center;
+    float: right;
+    margin-top: 50px;
+}
+
+.form-box {
+    box-sizing: border-box;
+    width: 600px;
+    margin: 42px;
+    padding: 0 100px;
+    height: 55px;
+    border-radius: 0 35px 35px 0px;
+    margin-bottom: 1rem;
+}
+
+
+.heading img {
+    float: right;
+    width: 23%;
+    height: 20;
+}
+
+.heading h3 {
+    font-family: "Poppins", Arial, sans-serif;
+    margin: 41px 10px 0px 10px;
+    font-size: 2em;
+    font-weight: 700;
+}
+
+.heading p {
+    margin: 0px 10px 40px 10px;
+    color: gray;
+    font-size: 1.1em;
+}
+
+
+.type {
+    width: 50%;
+    height: 55px;
+    border: 1px gray solid;
+    border-radius: 50px 0 0 50px;
+    padding: 0 15px;
+    border-right: none;
+    float: left;
+}
+
+.dummy {
+    width: 50%;
+    height: 55px;
+    border: 1px gray solid;
+    padding: 0 15px;
+    border-radius: 0px 30px 30px 0px;
+}
+
+
+.button {
+    width: 60%;
+    height: 55px;
+    border: none;
+    margin-bottom: 60px;
+    background-color: rgb(80, 218, 80);
+    color: white;
+    font-weight: bolder;
+    border-radius: 100px;
+    padding: 0.533rem 0.933rem;
+}
+
+
+.contact {
+    width: 100%;
+    height: 136px;
+    margin: 0;
+    padding: 50px;
+    background: blue;
+    color: white;
+    text-align: center;
+}
+
+.contact a{
+    color: white;
+    font-size: 20px;
+    display: inline;
+    align-items: center;
+    text-decoration: none;
+}
+
+.contact i.fa-solid.fa-phone {
+    color: white;
+}
+
+.col-thfive {
+    width: 49%;
+    float: left;
+}
+
+.col-thsix {
+    width: 50%;
+    float: right;
+    text-align: left;
+}
+
+
+
+
+
+
+.container-eight{
+    width: 1140px;
+    margin: 0 auto;
+}
+
+.second-container {
+    background: #0047bb;
+    width: 100%;
+    float: left;
+    height: 215px;
+    margin-bottom: 50px;
+}
+
+
+.second{
+    float: left;
+    width: 60%;
+    height: 165px;
+    color: white;
+    margin: 55px 0px 0px 0px;
+}
+
+.second h3 {
+    width: 100%;  
+    font-weight: 500;
+    font-size: 16.8px;
+    margin: 0px;
+}
+
+.second h2 {
+    font-size: 30px;
+    margin: 0px;
+}
+
+.second p {
+    font-weight: 600;
+    margin: 10px 0px;
+    color: beige;
+}
+
+
+.call{
+    float: left;
+    width: 38%;
+    height: 165px;
+    text-align: center;
+    margin: 60px 1px 1px 1px;
+    padding: 17px 0 1px 0;
+}
+
+.row-eigt {
+    float: left;
+    width: 100%;
+}
+
+.call i{
+    float: left;
+    font-size: 30px;
+    color: white;
+    padding: 14px;
+}
+
+.col-tei {
+    width: 50%;
+    float: left;
+    border-right: 1px white solid;
+}
+
+.call i.fa-solid.fa-phone {
+    color: white;
+    padding: 1px 1px 1px 1px;
+    margin: 10px 1px 1px 1px;
+}
+
+.call p {
+    display: inline;
+    color: white;
+    padding-right: 70px;
+}
+
+
+.call  strong a {
+    width: 156px;
+    float: left;
+    display: inline;
+    font-size: 17px;
+    font-weight: 700;
+    color: white;
+    text-decoration: none;
+}
+
+.call button{
+    background: white;
+    color: black;
+    float: right;
+    width: 80%;
+    height: 60px;
+    font-weight: bolder;
+    border-radius: 50px;
+    margin-right: 0px;
+    font-size: 15px;
+    border: 1px white solid;
+}
+
+
+.col-tnine {
+    width: 50%;
+    float: left;
+}
+
+
+
+
+
+
+.container-nine{
+    width: 1140px;
+    margin: 0 auto;
+}
+
+.row-nint{
+    width: 100%;
+    margin: 0px;
+    height: 360px;
+}
+.col-th {
+    float: left;
+    width: 40%;
+
+}
+
+.col-th ul{
+    width: 100%;
+    list-style: none;
+    padding: 3px 10px 14px 0px;
+}
+
+
+.col-th img{
+    width: 25%;
+    height: 40px;
+    margin: 30px 0px;
+}
+
+.col-th p{
+    width: 70%;
+    height: 40px;
+    margin: 0px 30px 25px 0px;
+    color: gray;
+    font-size: 15px;
+}
+
+.ones{
+    width: 40%;
+    height: 40px;
+}
+
+.ones a {
+    color: black;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.ones li{
+    margin: 18px 0px;
+}
+
+.twot{
+    width: 30%;
+    margin: 45px 0px;
+    float: left;   
+}
+
+.twot li{
+    margin: 5px;
+    padding: 1px;
+}
+
+.twot img {
+    width: 70%;
+    max-width: 10px 10px;
+}
+
+.twot i.fa-brands.fa-instagram {
+    margin: 10px;
+    font-size: 15px;
+    color: black;
+}
+
+.twot i.fa-brands.fa-square-facebook{
+    margin: 10px;
+    font-size: 15px;
+}    
+
+.twot i.fa-brands.fa-x-twitter {
+    margin: 10px;
+    font-size: 15px;
+}
+
+
+.col-twot{
+    float: left;
+    width: 59%;
+    height: 270px;
+}
+
+.option{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.option li{
+    float: left;
+    width: 50%;
+    margin: 10px 0;
+    font-size: 13px;
+}
+
+.option li a{
+    text-decoration: none;
+    color: gray;
+}
+
+.option-one{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.option-one li{
+    float: left;
+    width: 50%;
+    margin: 10px 0;
+    font-size: 13px;
+}
+
+.option-one li a{
+    text-decoration: none;
+    color: gray;
+}
+
+.row-twot{
+    box-sizing: content-box;
+    width: 100%;
+    float: left;
+    height: 260px;
+}
+
+
+
+.col-thone{
+    box-sizing: content-box;
+    float: left;
+    width: 50%;
+}
+
+.col-thone h4 {
+    font-size: 17.64px;
+}
+
+.col-thtwo{
+    float: left;
+    width: 50%;
+}
+
+.col-thtwo h4 {
+    font-size: 17.64px;
+}
+
+.mail{
+    float: left;
+    width: 75%;
+    height: 75px;
+}
+
+.mail h4{
+    float: left;
+    width: 40%;
+    margin: 10px;
+}
+
+form.user{
+    float: left;
+    width: 30%;
+    height: 49%;
+}
+
+input.username{
+    width: 150%;
+    height: 45px;
+    border: 1px gray solid;
+    border-radius: 40px;
+}
+
+
+hr{
+    width: 100%;
+}
+
+
+.instruction {
+    width: 100%;
+    float: left;
+}
+
+
+.instruction p{
+    float: left;
+    width: 100%;
+    height: 50px;
+    text-align: center;
+    color: gray;
+    font-size: 13px;
+}
+
+footer.footer {
+    width: 100%;
+    float: left;
+}
+
+
+.container {
+    width: 1140px;
+    margin: 0 auto;
+}
